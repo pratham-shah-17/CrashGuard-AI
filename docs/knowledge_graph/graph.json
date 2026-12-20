@@ -21,8 +21,8 @@
       "type": "config"
     },
     {
-      "id": "edge_family-track",
-      "label": "Function: family-track",
+      "id": "edge_sync-osm-facilities",
+      "label": "Function: sync-osm-facilities",
       "type": "backend"
     },
     {
@@ -31,13 +31,8 @@
       "type": "backend"
     },
     {
-      "id": "edge_sync-osm-facilities",
-      "label": "Function: sync-osm-facilities",
-      "type": "backend"
-    },
-    {
-      "id": "edge_sms-dispatch",
-      "label": "Function: sms-dispatch",
+      "id": "edge_family-track",
+      "label": "Function: family-track",
       "type": "backend"
     },
     {
@@ -46,19 +41,14 @@
       "type": "backend"
     },
     {
+      "id": "edge_sms-dispatch",
+      "label": "Function: sms-dispatch",
+      "type": "backend"
+    },
+    {
       "id": "module_services",
       "label": "Library: services",
       "type": "module"
-    },
-    {
-      "id": "file_emergency_orchestrator",
-      "label": "emergency_orchestrator",
-      "type": "file"
-    },
-    {
-      "id": "file_emergency_beacon_service",
-      "label": "emergency_beacon_service",
-      "type": "file"
     },
     {
       "id": "file_voice_assistant_service",
@@ -66,13 +56,23 @@
       "type": "file"
     },
     {
-      "id": "file_inactivity_crash_detector",
-      "label": "inactivity_crash_detector",
+      "id": "file_ble_payload_codec",
+      "label": "ble_payload_codec",
       "type": "file"
     },
     {
-      "id": "file_hardware_trigger_service",
-      "label": "hardware_trigger_service",
+      "id": "file_family_tracking_service",
+      "label": "family_tracking_service",
+      "type": "file"
+    },
+    {
+      "id": "file_nearby_sos_preferences",
+      "label": "nearby_sos_preferences",
+      "type": "file"
+    },
+    {
+      "id": "file_triage_validation_agent",
+      "label": "triage_validation_agent",
       "type": "file"
     },
     {
@@ -81,28 +81,28 @@
       "type": "module"
     },
     {
-      "id": "file_bystander_coach_screen",
-      "label": "bystander_coach_screen",
+      "id": "file_family_circle_screen",
+      "label": "family_circle_screen",
       "type": "file"
     },
     {
-      "id": "file_gemma_model_download_screen",
-      "label": "gemma_model_download_screen",
+      "id": "file_settings_screen",
+      "label": "settings_screen",
       "type": "file"
     },
     {
-      "id": "file_mesh_chat_screen",
-      "label": "mesh_chat_screen",
+      "id": "file_map_widget",
+      "label": "map_widget",
+      "type": "file"
+    },
+    {
+      "id": "file_safe_walk_navigator_screen",
+      "label": "safe_walk_navigator_screen",
       "type": "file"
     },
     {
       "id": "file_status_indicator",
       "label": "status_indicator",
-      "type": "file"
-    },
-    {
-      "id": "file_good_samaritan_law_screen",
-      "label": "good_samaritan_law_screen",
       "type": "file"
     },
     {
@@ -194,7 +194,7 @@
     },
     {
       "source": "flutter_app",
-      "target": "edge_family-track",
+      "target": "edge_sync-osm-facilities",
       "relation": "calls API"
     },
     {
@@ -204,12 +204,7 @@
     },
     {
       "source": "flutter_app",
-      "target": "edge_sync-osm-facilities",
-      "relation": "calls API"
-    },
-    {
-      "source": "flutter_app",
-      "target": "edge_sms-dispatch",
+      "target": "edge_family-track",
       "relation": "calls API"
     },
     {
@@ -219,18 +214,13 @@
     },
     {
       "source": "flutter_app",
+      "target": "edge_sms-dispatch",
+      "relation": "calls API"
+    },
+    {
+      "source": "flutter_app",
       "target": "module_services",
       "relation": "contains"
-    },
-    {
-      "source": "module_services",
-      "target": "file_emergency_orchestrator",
-      "relation": "implements"
-    },
-    {
-      "source": "module_services",
-      "target": "file_emergency_beacon_service",
-      "relation": "implements"
     },
     {
       "source": "module_services",
@@ -239,12 +229,22 @@
     },
     {
       "source": "module_services",
-      "target": "file_inactivity_crash_detector",
+      "target": "file_ble_payload_codec",
       "relation": "implements"
     },
     {
       "source": "module_services",
-      "target": "file_hardware_trigger_service",
+      "target": "file_family_tracking_service",
+      "relation": "implements"
+    },
+    {
+      "source": "module_services",
+      "target": "file_nearby_sos_preferences",
+      "relation": "implements"
+    },
+    {
+      "source": "module_services",
+      "target": "file_triage_validation_agent",
       "relation": "implements"
     },
     {
@@ -254,27 +254,27 @@
     },
     {
       "source": "module_ui",
-      "target": "file_bystander_coach_screen",
+      "target": "file_family_circle_screen",
       "relation": "implements"
     },
     {
       "source": "module_ui",
-      "target": "file_gemma_model_download_screen",
+      "target": "file_settings_screen",
       "relation": "implements"
     },
     {
       "source": "module_ui",
-      "target": "file_mesh_chat_screen",
+      "target": "file_map_widget",
+      "relation": "implements"
+    },
+    {
+      "source": "module_ui",
+      "target": "file_safe_walk_navigator_screen",
       "relation": "implements"
     },
     {
       "source": "module_ui",
       "target": "file_status_indicator",
-      "relation": "implements"
-    },
-    {
-      "source": "module_ui",
-      "target": "file_good_samaritan_law_screen",
       "relation": "implements"
     },
     {
